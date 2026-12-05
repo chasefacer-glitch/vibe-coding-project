@@ -17,7 +17,7 @@ the empty/lack of of dashboard action items
 
 ## v2 build
 
-- **Shareable link:** https://lovable.dev/preview/4Rl4ncyCNigyYw4VPT1WpPzF0zqOMB9s
+- **Shareable link:** https://the-dashboard-nobody-reads.lovable.app
 - **Before → after:** Bare headline + one CTA → a more actionable marketing dashboard that leads with what changed, why, and what to do, with filters and a channel trend chart as supporting evidence.
 - **What each pass changed:**
   - Design Match: Matched Superads' layout and visual style: off-white background, forest green accent, bordered cards, pill badge, filter row.
