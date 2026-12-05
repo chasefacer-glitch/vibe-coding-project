@@ -10,11 +10,11 @@ Scenario 04 · The Dashboard Nobody Reads
 
 _The one belief that, if false, sinks the idea._
 
-Marketing managers will trust and act on one insight the dashboard picks for them, without needing to see the full set of charts first.
+Marketing managers will act on the recommended actions at the top instead of scrolling past them to the secondary dashboard.
 
 ## Hypothesis
 
-> We believe **a first screen that replaces the 12-chart grid with one headline change, a plain-language reason it happened, and one recommended next action** will cause **users to act on the insight within 15 seconds instead of bouncing or exporting to a spreadsheet** for **marketing managers checking paid social performance at the start of the week**. We'll know we're right when **4 of 5 first-time testers can name the problem and click the recommended action within 15 seconds without prompting, and none ask to see the other charts**.
+> We believe **a prioritized first screen that leads with the 3 most important metrics, puts the recommended next actions directly below them, and moves the rest of the dashboard to a secondary section underneath** will cause **users to act on the insight within 15 seconds instead of bouncing or exporting to a spreadsheet** for **marketing managers checking paid social performance at the start of the week**. We'll know we're right when **4 of 5 first-time testers can name the top problem and click a recommended action within 15 seconds without prompting, before scrolling to the secondary dashboard.**.
 
 ## Risk type
 
@@ -26,7 +26,7 @@ Marketing managers will trust and act on one insight the dashboard picks for the
 
 _The result that would make you stop or pivot._
 
-If 2 or more of 5 testers can't name the problem within 15 seconds, or skip the recommended action to go looking for the full charts, the single-insight premise is wrong. Pivot to a short ranked list of the top 3 insights.
+If 2 or more of 5 testers can't name the top problem within 15 seconds, or scroll past the actions to the secondary dashboard first, the hierarchy isn't working. Pivot to a single-insight screen with no secondary dashboard.
 
 ## The three ingredients
 
