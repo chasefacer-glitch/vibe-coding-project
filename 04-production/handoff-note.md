@@ -23,8 +23,17 @@ A clickable prototype of an action-first paid social dashboard for marketing man
 
 | Area | State | Notes |
 |---|---|---|
-| Metric math & data layer | solid | One source of truth: raw counts in, everything derived, so figures reconcile across all four screens. 19 passing tests. Code grouped by screen with data separated from display. |
-| Database & actions | rough | Database is seeded but unused (data lives in two places). Pause is local state, Dismiss only toasts, load times are made up, and "ad sets" are really campaigns. |
+| Metric math | solid | One source of truth: raw counts in, everything derived in `src/lib/prototype.ts`, so figures reconcile across all four screens. Mobile and desktop CVR share one definition. 19 passing tests. |
+| Code structure | solid | Grouped by screen in `src/features/`, data separated from display, thin routes. |
+| Campaign table states | solid | Loading, empty and error states with exact copy and a working retry; previewable via `?state=`. |
+| Database schema | solid | Six tables matching the dataset shape; seeded totals verified against Home (1,501 conversions, $53,264 spend). |
+| Database wiring | rough | Tables exist but no screen reads them; data now lives in two places that can drift apart. |
+| Fictional data | rough | Every number is invented, including load times (2.48s mobile, 1.61s desktop) set to tell a "site is fine" story. |
+| Pause flow | rough | "Ad sets" are really the top 2 campaigns; Confirm pause is local screen state, sends nothing, resets on refresh. |
+| Dismiss, account & date selectors | rough | Dismiss only shows a toast; dropdowns select but don't change the data. |
+| Loading & error source | rough | Simulated with a timer and URL parameter, not a real fetch. |
+| Navigation & shell | rough | `/campaigns` has no sidebar or top bar; Creatives, Audiences, Reports and Settings are placeholders. |
+| Root README | rough | Still Lovable's boilerplate; no in-code documentation beyond AGENTS.md. |
 
 ## Risks & assumptions for the team
 
