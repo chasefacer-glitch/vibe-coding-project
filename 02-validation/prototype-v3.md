@@ -3,8 +3,8 @@
 > Module 2 · Validation. The prototype is a hypothesis test, not a demo.
 
 ## Link 
-https://the-dashboard-nobody-reads.lovable.app
-https://channel-pulse-atlas.lovable.app
+- https://the-dashboard-nobody-reads.lovable.app
+- https://channel-pulse-atlas.lovable.app
 
 _____
 
