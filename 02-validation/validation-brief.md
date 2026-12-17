@@ -26,7 +26,7 @@ Marketing managers will act on the recommended actions at the top instead of scr
 
 _The result that would make you stop or pivot._
 
-If 2 or more of 5 testers can't name the top problem within 15 seconds, or scroll past the actions to the secondary dashboard first, the hierarchy isn't working. Pivot to a single-insight screen with no secondary dashboard.
+If a guided headline + action still bounces, the metric itself may be wrong, pivot.
 
 ## The three ingredients
 
