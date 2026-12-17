@@ -2,7 +2,7 @@
 
 > Module 2 · Validation. The prototype is a hypothesis test, not a demo.
 
-## Link
+## Link https://channel-pulse-atlas.lovable.app
 
 _____
 
