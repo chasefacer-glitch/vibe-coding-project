@@ -34,4 +34,4 @@ _The evidence that justifies the call:_
 
 - **Demo link:** https://funnel-scout-campaign-compass.lovable.app
 - **The one-sentence story:** A paid social dashboard that tells marketing managers where to take action first, not just what happened.
-- **Where it landed on the Confidence Line (M2 → now):** Usability risk partly closed: users find and follow the action path unaided. Still iterating on proving the 15s first action with 5 testers.
+- **Where it landed on the Confidence Line (M2 → now):** Users find the action path on their own. Still need at least 5 testers to prove the 15-second goal.
