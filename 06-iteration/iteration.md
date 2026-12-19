@@ -16,7 +16,7 @@ _Analytics snapshot: visitors 3; page views 32; views per visit 10.67; duration 
 
 | Change | Hypothesis | Result |
 |---|---|---|
-| _____ | _____ | _____ |
+| Sidebar now only links to built screens; unbuilt items are disabled with a "Coming soon" label instead of opening error pages. | Removing dead-end pages keeps first-time users on Home and clicking a recommended action instead of wandering. | Verified: no more error pages, nothing else broke. Too early for new user data. |
 
 ## Peer feedback
 
@@ -24,14 +24,14 @@ N/A
 
 ## The recommendation
 
-**Decision:** ☐ Go  ☐ Iterate  ☐ Kill
+**Decision:** ☐ Go  ☑ Iterate  ☐ Kill
 
 _The evidence that justifies the call:_
 
-_____
+0% bounce now. All 3 visitors reached Campaigns unaided. Early signals are positive, but too few users and the 15s action test is still untested, so iterate.
 
 ## Final showcase
 
-- **Demo link:** _____
-- **The one-sentence story:** _____
-- **Where it landed on the Confidence Line (M2 → now):** _____
+- **Demo link:** https://funnel-scout-campaign-compass.lovable.app
+- **The one-sentence story:** A paid social dashboard that tells marketing managers where to take action first, not just what happened.
+- **Where it landed on the Confidence Line (M2 → now):** Usability risk partly closed: users find and follow the action path unaided. Still iterating on proving the 15s first action with 5 testers.
