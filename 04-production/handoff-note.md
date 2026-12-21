@@ -4,8 +4,6 @@
 
 > **Updated after M5 (Dec 19):** This document records the build at the end of Module 4. Since then, screens read from the database, sign-in is required, users only see their own data, and Pause/Dismiss are saved per user. Loading and error states are real, `/campaigns` has the shared sidebar and top bar, the error button says "Retry", and unbuilt sidebar pages are disabled. Running the app now requires the database and an account. Current details: `05-fullstack/fullstack.md`.
 
-**Code:** https://github.com/chasefacer-glitch/funnel-scout-campaign-compass (synced from Lovable)
-
 ## What this is
 
 A clickable prototype of an action-first paid social dashboard for marketing managers at a DTC e-commerce brand. It tests one hypothesis: putting four key metrics and three ranked recommended actions at the top of the screen lets a manager name the week's main problem and choose an action within 15 seconds, without coaching. That hypothesis has not been tested yet — the pass mark is 4 of 5 first-time testers. Four screens tell one fictional story: "Hearth & Pine" sees paid social conversions fall ~22% week over week, almost entirely from mobile checkout, driven by two campaigns. All numbers are invented. A Supabase database now holds a copy of the data, but no screen reads from it yet.
@@ -48,9 +46,9 @@ A clickable prototype of an action-first paid social dashboard for marketing man
 
 ## How to run it
 
+From the app's code folder (private repo, access on request):
+
 ```
-git clone https://github.com/chasefacer-glitch/funnel-scout-campaign-compass
-cd funnel-scout-campaign-compass
 bun install
 bun run dev        # open the local address it prints
 bun run test       # run the tests
