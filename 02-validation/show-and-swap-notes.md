@@ -8,7 +8,7 @@ A redesigned paid social dashboard for marketing managers (https://channel-pulse
 
 ## What my partner understood (in their words)
 
-N/A. Feedback was informal and live in class, so there are no written notes.
+N/A
 
 ## Where they got confused / pushed back
 
