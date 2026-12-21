@@ -10,7 +10,7 @@ Marketing managers open the paid social dashboard at the start of the week, see 
 
 This prototype tests (not yet validated) the hypothesis:
 > Hypothesis: Prioritizing 3–4 hero metrics above the fold and positioning prescriptive recommended actions directly beneath them—rather than hiding insights behind filters, charts, and pivot tables—lets marketing managers diagnose the weekly conversion driver and choose the right action in under 15 seconds without coaching.
-> Success: 4 of 5 first-time
+> Success: 4 of 5 first-time testers name the top problem and click a recommended action within 15 seconds, before scrolling to the secondary dashboard.
 
 ## Users & jobs
 

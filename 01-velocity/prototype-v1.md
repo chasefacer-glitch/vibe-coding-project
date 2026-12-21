@@ -21,7 +21,7 @@ _Tick the scenario you built in Lab 1 (the same one you selected in the lab guid
 
 - **What I built:** A one-screen dashboard for a paid-ads marketing manager
 - **Tool used:** Lovable
-- **Shareable link:** https://lovable.dev/projects/ad19ff71-7e9a-4028-8a22-e87578fa32cb?magic_link=mc_59af4600-892c-4eba-a7e8-d2c99deed6cd
+- **Shareable link:** v1 preview link has expired. The same project, after the v2 upgrades, is live at https://the-dashboard-nobody-reads.lovable.app
 
 ## Show & Swap read
 
