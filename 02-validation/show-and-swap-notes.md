@@ -8,7 +8,7 @@ A redesigned paid social dashboard for marketing managers (https://channel-pulse
 
 ## What my partner understood (in their words)
 
-If 2 or more of 5 testers can't name the top problem within 15 seconds, or scroll past the actions to the secondary dashboard first, the hierarchy isn't working. Pivot to a single-insight screen with no secondary dashboard.
+N/A. Feedback was informal and live in class, so there are no written notes.
 
 ## Where they got confused / pushed back
 

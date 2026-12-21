@@ -58,6 +58,6 @@ Error copy mismatch: it says "Refresh," but only the button works, so change the
 
 _What my partner understood from my prompts with no explanation, and what I'll change._
 
-- **What they said each prompt does:** N/A
+- **What they said each prompt does:** N/A. Feedback was informal and live in class, so there are no written notes.
 - **What they'd swap to reuse it:** N/A
 - **What I'll tighten:** N/A
