@@ -7,10 +7,10 @@
 _What real usage showed: numbers if your tool has analytics, counted behavior if it does not. Put the signal that matters on screen._
 
 - **Primary signal:** Session duration, Views per visit
-- **What moved:** It works, nobody bounced after the landing on home screen. All 3 visitors went from the home screen, through sign-in, to the Campaigns page without help.
-- **What didn't:** Short visits, and not all action items were clicked or opened. Other pages that aren't built yet could be a distraction, since they don't load and return error states.
+- **What moved:** 4 of 7 visitors got past sign-in to the Campaigns page, where the top recommended action leads.
+- **What didn't:** Short visits, and only 1 visitor each opened the load-time and pause screens. Other pages that aren't built yet could be a distraction, since they don't load and return error states.
 
-_Analytics snapshot: visitors 3; page views 32; views per visit 10.67; duration 51s; bounce 0%._
+_Analytics snapshot (Lovable, Dec 19, 2026): visitors 7; page views 62; views per visit 8.86; duration 51s. Bounce rate reads 0%, but I'm not counting it: Home redirects signed-out visitors to sign-in, so nearly every visit logs two page views._
 
 ## Iteration sprint
 
@@ -28,10 +28,10 @@ N/A
 
 _The evidence that justifies the call:_
 
-0% bounce now. All 3 visitors reached Campaigns unaided. Early signals are positive, but too few users and the 15s action test is still untested, so iterate.
+4 of 7 visitors reached Campaigns, an early positive signal. But that's too few users, bounce rate isn't reliable behind sign-in, and the 15s action test hasn't been run, so iterate. Next: run it with 5 first-time testers.
 
 ## Final showcase
 
 - **Demo link:** https://funnel-scout-campaign-compass.lovable.app
 - **The one-sentence story:** A paid social dashboard that tells marketing managers where to take action first, not just what happened.
-- **Where it landed on the Confidence Line (M2 → now):** Users find the action path on their own. Still need at least 5 testers to prove the 15-second goal.
+- **Where it landed on the Confidence Line (M2 → now):** Some users reach the action path (4 of 7). Still need at least 5 testers to prove the 15-second goal.
