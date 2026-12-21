@@ -2,6 +2,8 @@
 
 > My final project for Product School's **AI Vibe Coding** certification. One product problem, carried from Module 2 to Module 6: each build advances the same idea along the **Confidence Line**, from a validated hypothesis to a live, measured product.
 
+**Live product:** https://funnel-scout-campaign-compass.lovable.app (create a free account to view)
+
 This is a **template repo**. Click **Use this template → Create a new repository**, name it `my-vibe-coding-project`, and commit one module's artifact per session. **The repo is your portfolio, it shows the journey, not just the endpoint.**
 
 ---
@@ -10,12 +12,12 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 | # | Module | Commits | Status | Folder |
 |---|---|---|---|---|
-| 1 | **Velocity** | `prototype-v1.md` · `prototype-v2.md` · `confidence-line-reflection.md` | ☐ | `01-velocity/` |
-| 2 | **Validation** | `validation-brief.md` · `prototype-v3.md` · `show-and-swap-notes.md` | ☐ | `02-validation/` |
-| 3 | **Prompt Chaining** | `PROMPTS.md` (Living Prompt Pack) | ☐ | `03-chaining/` |
-| 4 | **Production Specs** | `PRD.md` · `handoff-note.md` | ☐ | `04-production/` |
-| 5 | **Full-Stack** | deployed share link + hardening notes | ☐ | `05-fullstack/` |
-| 6 | **Evals & Iteration** | final showcase + go/iterate/kill recommendation | ☐ | `06-iteration/` |
+| 1 | **Velocity** | `prototype-v1.md` · `prototype-v2.md` · `confidence-line-reflection.md` | ✅ | `01-velocity/` |
+| 2 | **Validation** | `validation-brief.md` · `prototype-v3.md` · `show-and-swap-notes.md` | ✅ | `02-validation/` |
+| 3 | **Prompt Chaining** | `PROMPTS.md` (Living Prompt Pack) | ✅ | `03-chaining/` |
+| 4 | **Production Specs** | `PRD.md` · `handoff-note.md` | ✅ | `04-production/` |
+| 5 | **Full-Stack** | deployed share link + hardening notes | ✅ | `05-fullstack/` |
+| 6 | **Evals & Iteration** | final showcase + go/iterate/kill recommendation | ✅ | `06-iteration/` |
 
 ## My scenario
 
@@ -24,10 +26,10 @@ _Pick one in Module 2: no switching after M2._
 - [ ] The Retention Engine (B2B SaaS, value risk)
 - [ ] The Internal Tool Nobody Uses (CRM, usability)
 - [ ] The Marketplace Trust Problem (value / feasibility)
-- [ ] The Dashboard Nobody Reads (usability)
+- [x] The Dashboard Nobody Reads (usability)
 - [ ] Bring your own (instructor-approved)
 
-**Chosen scenario:** _____
+**Chosen scenario:** Scenario 04 · The Dashboard Nobody Reads
 
 ## The three ingredients (visible in every build)
 

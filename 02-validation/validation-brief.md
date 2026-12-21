@@ -26,7 +26,7 @@ Marketing managers will act on the recommended actions at the top instead of scr
 
 _The result that would make you stop or pivot._
 
-If a guided headline + action still bounces, the metric itself may be wrong, pivot.
+If 2 or more of 5 testers can't name the top problem within 15 seconds, or go to the sidebar, filters, summary panel or secondary dashboard before clicking an action, pivot to a single-insight screen with no secondary dashboard.
 
 ## The three ingredients
 

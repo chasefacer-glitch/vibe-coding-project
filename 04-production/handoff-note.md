@@ -2,6 +2,8 @@
 
 > Module 4 · Production Specs. Open the black box, make the build legible to an engineer.
 
+> **Updated after M5 (Dec 19):** This document records the build at the end of Module 4. Since then, screens read from the database, sign-in is required, users only see their own data, and Pause/Dismiss are saved per user. Loading and error states are real, `/campaigns` has the shared sidebar and top bar, the error button says "Retry", and unbuilt sidebar pages are disabled. Running the app now requires the database and an account. Current details: `05-fullstack/fullstack.md`.
+
 **Code:** https://github.com/chasefacer-glitch/funnel-scout-campaign-compass (synced from Lovable)
 
 ## What this is

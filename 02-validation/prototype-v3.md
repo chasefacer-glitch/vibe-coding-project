@@ -16,8 +16,9 @@ The data is all there, but users can't find the insight, so they bounce.
 
 ## Context injected (no placeholders)
 
-- **Real user quotes on screen:** “I open it, see twelve charts, and have no idea which one I'm supposed to act on. So I close it.” / “The number I need is in there, but it takes six clicks and three filters to find it.”
-- **Domain metrics on screen:** 60% Bounce rate: sessions under 15s with no interaction. / 12 Charts on the default landing view. / 6 clicks To reach the most-requested metric.
+- **Real user quotes (shaped the build, not shown in the UI):** “I open it, see twelve charts, and have no idea which one I'm supposed to act on. So I close it.” / “It tells me *what* happened but never *what to do about it*. I still export to a spreadsheet to think.”
+- **Problem metrics (shaped the build, not shown in the UI):** 60% bounce rate: sessions under 15s with no interaction. / 12 charts on the default landing view. / 74% of users export to a spreadsheet to actually analyze.
+- **Domain metrics on screen (fictional dataset):** Conversions 1,501 (down 22%) / Mobile checkout CVR 40.1% (down 27%) / Desktop checkout CVR 65.1% (flat) / CPA $35.49 (up 27%).
 
 ## Iteration log (v1 → v3)
 
